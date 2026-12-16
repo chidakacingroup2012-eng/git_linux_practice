@@ -1,0 +1,3 @@
+name: Chisato Hidaka
+favorite_language: Java
+goal: GitHubでPRを作れるようになる
