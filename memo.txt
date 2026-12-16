@@ -1,3 +1,2 @@
 today: LinuxコマンドとGitを練習した
 next: pushしてPRをさくせいする
-
